@@ -8,6 +8,8 @@
 
 ## Die Entwicklung der Transistoren 
 
+## Die Entwicklung der integrierten Schalter
+
 ## Zusammenfassung
 
 ## Literatur
